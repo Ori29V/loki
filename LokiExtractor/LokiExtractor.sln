@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LokiExtractor", "LokiExtractor\LokiExtractor.csproj", "{4A03B120-F3A2-4FFB-A9E3-7F97F7AF49FD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A03B120-F3A2-4FFB-A9E3-7F97F7AF49FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A03B120-F3A2-4FFB-A9E3-7F97F7AF49FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A03B120-F3A2-4FFB-A9E3-7F97F7AF49FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A03B120-F3A2-4FFB-A9E3-7F97F7AF49FD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0DC63A8B-6073-4335-9C42-8D5B90912DF5}
+	EndGlobalSection
+EndGlobal
